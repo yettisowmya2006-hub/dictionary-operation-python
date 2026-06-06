@@ -1,0 +1,9 @@
+J = {'name': 'Mohan','sport':'kabaddi','strength': 7,'role': 'defender'}
+print(J['role'] == 'rider' )
+# print(J['role'].update('rider'))
+J['role'] = 'rider'
+print(J)
+J.pop('strength')
+print(J)
+print(J.update({'role':'supporter'}))
+print(J)
